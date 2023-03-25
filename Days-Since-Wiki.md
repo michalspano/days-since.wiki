@@ -1,7 +1,6 @@
 <h2 align="center">
     <i>Days Since</i> – the Discord Bot
     <br>
-    <img src="assets/timer.png" width="25px" height="25px" alt="logo"/>
     <a href="https://discord.com/api/oauth2/authorize?client_id=990906101644005426&permissions=59456&scope=bot">
         <img src="https://img.shields.io/badge/Add%20to%20your%20server-7289DA?style=for-the-badge&logo=discord&logoColor=white"/>
     </a>
