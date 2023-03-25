@@ -1,1 +1,1 @@
-Foo bar baz
+I'm open to any **PR**s.
